@@ -38,7 +38,7 @@ An interactive credit risk analytics dashboard built with Streamlit, analyzing 3
 
 ```bash
 # Clone the repository
-git clone https://github.com/ishitab02/credit-risk-dashboard.git
+git clone https://github.com/kingshuk26/credit-risk-xai-system.git
 cd credit-risk-dashboard
 
 # Install dependencies
